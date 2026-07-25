@@ -27,3 +27,4 @@ A simple and modern study planner built with **HTML, CSS, and JavaScript**. It h
  Open the project folder in VS Code.
  Open `index.html` with **Live Server**.
  Start planning your study sessions!
+ to acceces my website https://bemulgenormallikarjun-ui.github.io/Study-Planner/
