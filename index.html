@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Study Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+   <header>
+
+    <h1>🎓Study Planner</h1>
+
+    <div class="top-right">
+
+
+        <div id="motivationBox">
+
+            <input
+                type="text"
+                id="motivationInput"
+                placeholder="Write today's motivation...">
+
+            <button id="saveMotivationBtn">
+                Save
+            </Enter,button>
+
+        </div>
+
+       
+        <div id="miniCalendar">
+
+            <div id="monthYear"></div>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Su</th>
+                        <th>Mo</th>
+                        <th>Tu</th>
+                        <th>We</th>
+                        <th>Th</th>
+                        <th>Fr</th>
+                        <th>Sa</th>
+                    </tr>
+                </thead>
+
+                <tbody id="calendarBody"></tbody>
+
+            </table>
+
+        </div>
+
+        <button id="themeBtn">
+             Dark Mode
+        </button>
+
+    </div>
+
+</header>
+
+
+    <section class="dashboard">
+
+        <div class="card">
+
+            <h2> Subjects</h2>
+
+            <p id="subjectCount">0 Subjects</p>
+
+        </div>
+
+        <div class="card">
+
+            <h2> Completed</h2>
+
+            <p id="completedTasks">0 Tasks</p>
+
+        </div>
+
+        <div class="card">
+
+            <h2> Pending</h2>
+
+            <p id="pendingTasks">0 Tasks</p>
+
+        </div>
+
+        <div class="card">
+
+            <h2> Study Streak</h2>
+
+            <p id="streak">0 Days</p>
+
+        </div>
+
+    </section>
+
+
+    <button id="resetStreakBtn">
+
+         Reset Study Streak
+
+    </button>
+
+   
+
+    <section class="panel">
+
+        <h2>Add Subject</h2>
+
+        <input
+            type="text"
+            id="subjectInput"
+            placeholder="Enter Subject">
+
+        <button id="addSubjectBtn">
+
+            Add Subject
+
+        </Enter,button>
+
+    </section>
+
+
+    <section class="panel">
+
+        <h2>Your Subjects</h2>
+
+        <ul id="subjectList">
+
+        </ul>
+
+    </section>
+
+  
+
+    <section class="panel">
+
+        <h2>Today's Tasks</h2>
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter Task">
+
+        <button id="addTaskBtn">
+
+           Add Task
+            
+        </button>
+
+        <ul id="taskList">
+
+        </ul>
+
+    </section>
+
+   
+
+    <section class="panel">
+
+        <h2> Study Timer</h2>
+
+    
+
+        <input
+            type="number"
+            id="hours"
+            placeholder="Hours"
+            min="0">
+
+        <input
+            type="number"
+            id="minutes"
+            placeholder="Minutes"
+            min="0"
+            max="59">
+
+        <input
+            type="number"
+            id="seconds"
+            placeholder="Seconds"
+            min="0"
+            max="59">
+
+        <h1 id="timer">
+
+            00:00:00
+
+        </h1>
+
+        <button id="startBtn">
+
+             Start
+
+        </Enter,button>
+
+        <button id="pauseBtn">
+
+             Pause
+
+        </button>
+
+        <button id="resetBtn">
+
+             Reset
+
+        </button>
+
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
